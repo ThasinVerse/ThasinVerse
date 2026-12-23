@@ -156,7 +156,10 @@ var educationData = {
             },
             "Biology": {
                 icon: "fa-dna",
-                videos: [{ title: "HSC 2027 Translation | mRNA থেকে Protein", url: "https://youtu.be/wX-LK8ou0W8" }]
+                videos: [
+                    { title: "HSC 2027 Translation | mRNA থেকে Protein", url: "https://youtu.be/wX-LK8ou0W8" },
+                    { title: "শ্বসনের স্নায়বিক নিয়ন্ত্রণ", url: "https://youtu.be/rboGpsiQbNE?si=C6Ths1N76MNurRKr" }
+                ]
             },
             "Chemistry": {
                 icon: "fa-flask",
