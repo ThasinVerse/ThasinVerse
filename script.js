@@ -168,6 +168,15 @@ var educationData = {
                     { title: "১ মোল আসলে কত?", url: "https://youtu.be/Q8nRvIInk-4" }
                 ]
             }
+            "ICT": {
+                icon: "fa-computer",
+                videos: [
+                    {
+                        title: "ফ্লিপফ্লপ ও রেজিস্টার | HSC ICT Chapter 3 | সংখ্যা পদ্ধতি ও ডিজিটাল ডিভাইস",
+                        url: "https://youtu.be/NcaphVTXfP8?si=ZkCzMpXJPEhTtZcR"
+                    }
+                ]
+            }
         }
     }
 };
