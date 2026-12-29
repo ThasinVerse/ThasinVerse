@@ -167,7 +167,7 @@ var educationData = {
                     { title: "বোহারের ফর্মুলা mvr = nh/2π", url: "https://youtu.be/SGTDSkbarSk" },
                     { title: "১ মোল আসলে কত?", url: "https://youtu.be/Q8nRvIInk-4" }
                 ]
-            }
+            },
             "ICT": {
                 icon: "fa-computer",
                 videos: [
